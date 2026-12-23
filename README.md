@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/yaqeen01data), committed h
 |---|---|---|---|
 | [March Revenue by Customer](./practice/sql/march-revenue-by-customer) | SQL | Easy | 2026-10-20 |
 | [Customers Without Orders](./practice/sql/customers-without-orders) | SQL | Easy | 2026-10-18 |
-| [Ad Clickers](./practice/sql/ad-clickers) | SQL | Easy | 2026-10-07 |
+| [The Price of Curiosity](./practice/sql/the-price-of-curiosity) | SQL | Easy | 2026-10-07 |
 
 <!-- datadriven:index:end -->
 
